@@ -1,0 +1,17 @@
+.main{
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+}
+
+.cards{
+    border: 2px solid;
+    margin: 4px;
+    border-radius: 1.5rem;
+    padding: 10px;
+    transition: transform 0.2s ease,
+                background-color 0.2s ease;
+}
+.cards:hover{
+    background-color: purple;
+    transform: scale(1.05);
+}
